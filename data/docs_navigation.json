@@ -1446,7 +1446,7 @@
           },
           {
             "url": "/docs/teaching/request-access/",
-            "title": "Request teaching-mode access",
+            "title": "Request instructor access",
             "section": "teaching",
             "group": "main",
             "other_url": "/guia/ensenar/solicitar-acceso/",
@@ -1468,7 +1468,7 @@
               },
               {
                 "url": "/docs/teaching/request-access/",
-                "title": "Request teaching-mode access",
+                "title": "Request instructor access",
                 "section": "teaching",
                 "group": "main",
                 "other_url": "/guia/ensenar/solicitar-acceso/",

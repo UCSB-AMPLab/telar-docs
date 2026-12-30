@@ -11,15 +11,13 @@ docs_section: compositor
 
 A course shares an object collection with sites made by student groups. Each group works on its own exhibition; course staff can enter its site through the course screen.
 
-Course creation appears only for accounts with course access. If the option is absent, you can still create a normal exhibition site.
+You need instructor access to create a course. To apply, open your account page, go to **Teach with Telar**, and choose **Apply for instructor access**. The Telar team reviews each application, and you can see the answer on your account page. While you wait, you can create a normal exhibition site.
 
 ## Create the course collection {#create-the-course-collection}
 
 When creating a project, choose the course option. Add the objects the class will work with and review their titles, credits and source addresses.
 
 Prepare a small sample narrative and the [workshop quick guide](/start/) before the session. Students need both a technical route and a question they can investigate with the materials.
-
-Open the course's management screen with its access password when prompted. Keep that password separate from the join codes you give students.
 
 ## Give students a class code {#give-students-a-class-code}
 
@@ -31,9 +29,11 @@ A student group should join with its site, rather than treating a staff code as 
 
 ## Add teaching staff {#add-teaching-staff}
 
-Create a separate staff code for instructors. Whoever enters it joins as an instructor, so share it only with the intended teaching team.
+Create a separate staff code for the people who teach the course with you. Anyone who enters it joins the staff of this course, so share it only with them.
 
-The course screen lists enrolled sites and their members. Open a site from that list to review its stories and help with authoring. Instructor access is tied to course membership.
+Course staff can create and deactivate class codes, remove sites from the course, and work on student sites. They can't publish those sites or choose the course's staff. A staff code gives access to one course. To create courses of their own, staff members apply for instructor access.
+
+The course screen lists the sites in the course and their members. Open a site from that list to review its stories and help with it.
 
 ## Manage the course over time {#manage-the-course-over-time}
 

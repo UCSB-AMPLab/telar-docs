@@ -1,5 +1,5 @@
 ---
-title: Request teaching-mode access
+title: Request instructor access
 url: /docs/teaching/request-access/
 translationKey: docs-teaching-request-access
 type: guide
