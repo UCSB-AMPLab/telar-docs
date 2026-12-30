@@ -11,7 +11,7 @@ docs_section: compositor
 
 Un curso comparte una colección de objetos con los sitios de los grupos de estudiantes. Cada grupo construye su exhibición; los docentes pueden entrar a ella desde la pantalla del curso.
 
-Para crear un curso necesitas acceso al modo docente. Solicítalo desde la página de tu cuenta: en **Enseña con Telar**, elige **Solicitar acceso al modo docente**. El equipo de Telar revisa cada solicitud, y verás la respuesta en esa misma página. Mientras tanto, puedes crear un sitio de exhibición normal.
+Para crear un curso necesitas acceso al modo docente. Solicítalo desde la página de tu cuenta: en **Enseña con Telar**, elige **Solicitar acceso al modo docente**. El equipo del Compositor revisa cada solicitud, y verás la respuesta en esa misma página. Mientras tanto, puedes crear un sitio de exhibición normal.
 
 ## Crea la colección del curso {#crea-la-colección-del-curso}
 

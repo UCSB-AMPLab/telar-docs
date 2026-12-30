@@ -11,7 +11,7 @@ docs_section: compositor
 
 A course shares an object collection with sites made by student groups. Each group works on its own exhibition; course staff can enter its site through the course screen.
 
-You need instructor access to create a course. To apply, open your account page, go to **Teach with Telar**, and choose **Apply for instructor access**. The Telar team reviews each application, and you can see the answer on your account page. While you wait, you can create a normal exhibition site.
+You need instructor access to create a course. To apply, open your account page, go to **Teach with Telar**, and choose **Apply for instructor access**. The Compositor team reviews each application, and you can see the answer on your account page. While you wait, you can create a normal exhibition site.
 
 ## Create the course collection {#create-the-course-collection}
 
